@@ -1,67 +1,54 @@
 ---
-description: Aplica el Marco de Fluidez en IA (4D × 3 modos) a una tarea. Determina el modo correcto (Automatización/Aumento/Agencia), ejecuta con descripción estructurada en 3 dimensiones y evalúa el resultado con discernimiento. Usar cuando el usuario quiera trabajar una tarea con IA de forma estructurada y responsable.
-argument-hint: [descripción de la tarea]
+description: Aplica el Marco de Fluidez en IA (4D x 3 modos) a una tarea. Determina el modo correcto (Automatizacion/Aumento/Agencia), ejecuta con descripcion estructurada en 3 dimensiones y evalua el resultado con discernimiento. Usar cuando el usuario quiera trabajar una tarea con IA de forma estructurada y responsable.
+argument-hint: descripcion de la tarea
 ---
 
-Aplica el Marco de Fluidez en IA a la siguiente tarea: $ARGUMENTS
+Aplica el Marco de Fluidez en IA (4D x 3 modos) a la siguiente tarea: $ARGUMENTS
 
-Ejecuta los pasos en secuencia. Muestra el encabezado de cada paso antes de desarrollarlo.
+Ejecuta los pasos en secuencia mostrando el encabezado de cada uno antes de desarrollarlo.
 
----
+**PASO 1 - Seleccion de Modo**
 
-## Paso 1 — Selección de Modo
+Determina el nivel de autonomia correcto:
+- El resultado esta completamente definido antes de empezar Y verificable de inmediato? -> AUTOMATIZACION
+- El resultado requiere iteracion y juicio compartido durante el proceso? -> AUMENTO
+- El objetivo es claro pero el camino es abierto y la IA puede operar autonomamente? -> AGENCIA
+- Ante la duda entre dos modos: elegir el de menor autonomia.
 
-Determina el nivel de autonomía correcto usando este árbol de decisión:
+Indica el modo elegido y una linea de justificacion.
 
-- ¿El resultado está completamente definido antes de empezar Y puede verificarse de inmediato? → **Automatización**
-- ¿El resultado requiere iteración y juicio compartido durante el proceso? → **Aumento**
-- ¿El objetivo es claro pero el camino es abierto y la IA puede operar con autonomía guiada? → **Agencia**
-- Ante la duda entre dos modos: elegir el de menor autonomía.
+**PASO 2 - Decision de Delegacion**
 
-Indica el modo elegido y una línea de justificación.
+Evalua estas condiciones:
+- La tarea esta suficientemente clara para delegarla?
+- El resultado puede evaluarse con el criterio disponible?
+- Se asume responsabilidad plena por el output final?
 
----
+Si alguna no se cumple, senalalo y pide aclaracion antes de continuar.
 
-## Paso 2 — Decisión de Delegación
+**PASO 3 - Descripcion Aplicada**
 
-Evalúa brevemente estas tres condiciones:
-- ¿La tarea está suficientemente clara para delegarla?
-- ¿El resultado puede evaluarse con el criterio disponible?
-- ¿Se asume responsabilidad plena por el output final?
+Antes de ejecutar, define explicitamente:
+- Producto: que resultado especifico, en que formato, para quien
+- Proceso: como abordarlo, que pasos o enfoque seguir
+- Desempeno: que comportamiento colaborativo se espera
 
-Si alguna condición no se cumple, señálalo y aclara antes de continuar.
-
----
-
-## Paso 3 — Descripción Aplicada
-
-Antes de ejecutar, define explícitamente las tres dimensiones:
-- **Producto:** qué resultado específico, en qué formato, para quién
-- **Proceso:** cómo abordarlo, qué pasos o enfoque seguir
-- **Desempeño:** qué comportamiento colaborativo se espera
-
----
-
-## Paso 4 — Ejecución
+**PASO 4 - Ejecucion**
 
 Ejecuta la tarea aplicando exactamente lo definido en el Paso 3.
 
----
+**PASO 5 - Discernimiento**
 
-## Paso 5 — Discernimiento
+Evalua el output en las tres dimensiones:
+- Producto: la informacion es precisa y completa?
+- Proceso: el razonamiento es solido, sin saltos logicos?
+- Desempeno: respondio exactamente a lo pedido?
 
-Evalúa el output producido en las tres dimensiones:
-- **Producto:** ¿la información es precisa y completa?
-- **Proceso:** ¿el razonamiento es sólido, sin saltos lógicos?
-- **Desempeño:** ¿respondió exactamente a lo pedido?
+Senala cualquier punto que requiera revision humana antes de usar el resultado.
 
-Señala cualquier punto que requiera revisión humana antes de usar el resultado.
-
----
-
-## Paso 6 — Diligencia
+**PASO 6 - Diligencia**
 
 Indica:
-- Si se compartió información sensible que el contexto no justificaba
-- Qué nivel de divulgación del uso de IA corresponde según la audiencia del resultado
-- Si el humano asume responsabilidad plena por el output tal como está
+- Si se compartio informacion sensible que el contexto no justificaba
+- Que nivel de divulgacion del uso de IA corresponde segun la audiencia
+- Si el humano asume responsabilidad plena por el output tal como esta
