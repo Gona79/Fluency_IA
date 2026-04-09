@@ -1,0 +1,19 @@
+# Configuración local de Claude Code (no compartir)
+.claude/settings.local.json
+
+# Configuración de IDE (específica del entorno local)
+.vscode/
+
+# Artefactos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Crash dumps y archivos temporales
+*.stackdump
+*.tmp
+*.log
+
+# Variables de entorno
+.env
+.env.*
